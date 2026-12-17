@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 425" preserveAspectRatio="none">
+  <defs>
+    <path id="line" d="M-40 100 C186 420 282 70 585 125 M1050 295 C1280 355 1360 47 1650 122"/>
+    <g id="note">
+      <ellipse rx="9.1" ry="5.7" transform="rotate(-23)"/>
+      <path d="M7.4 0v-47h1.4V0z"/>
+    </g>
+    <g id="eighth">
+      <use href="#note"/>
+      <path d="M7.4-47h1.4c3 16 30 20 13 45 8-20-8-25-15-30Z"/>
+    </g>
+    <g id="pair">
+      <use href="#note"/><use href="#note" x="43" y="-7"/>
+      <path d="M7.4-47l44.4-7v7l-44.4 7z"/>
+    </g>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity=".6"/><stop offset=".09" stop-color="white"/>
+      <stop offset=".29" stop-color="white" stop-opacity="0"/><stop offset=".71" stop-color="white" stop-opacity="0"/>
+      <stop offset=".94" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".6"/>
+    </linearGradient>
+    <mask id="edge"><rect width="1600" height="425" fill="url(#fade)"/></mask>
+  </defs>
+  <g mask="url(#edge)">
+    <g fill="none" stroke="#ba863e" stroke-width="1.2" opacity=".47">
+      <use href="#line" y="-26"/><use href="#line" y="-13"/><use href="#line"/><use href="#line" y="13"/><use href="#line" y="26"/>
+    </g>
+    <g fill="#bb853c" opacity=".64">
+      <use href="#eighth" transform="translate(15 167)rotate(28)"/>
+      <use href="#note" transform="translate(81 209)rotate(12)"/>
+      <use href="#pair" transform="translate(139 233)rotate(-5)"/>
+      <use href="#note" transform="translate(232 192)rotate(158)"/>
+      <use href="#eighth" transform="translate(285 198)rotate(-22)"/>
+      <use href="#pair" transform="translate(355 152)rotate(-18)"/>
+      <use href="#note" transform="translate(1200 268)rotate(-13)"/>
+      <use href="#pair" transform="translate(1262 233)rotate(-22)"/>
+      <use href="#note" transform="translate(1350 158)rotate(163)"/>
+      <use href="#eighth" transform="translate(1408 152)rotate(-18)"/>
+      <use href="#pair" transform="translate(1497 92)rotate(170)"/>
+      <use href="#note" transform="translate(1557 108)rotate(6)"/>
+      <path d="M111 190l-6 52h1.5l6-52zM258 159l21 48h1.4l-21-48zM1380 125l20 48h1.4l-20-48zM1523 84l5 51h1.5l-5-51z"/>
+    </g>
+  </g>
+</svg>
